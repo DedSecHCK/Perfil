@@ -1,0 +1,120 @@
+
+/* Estilos base para el proyecto limpio */
+
+/* Threads background */
+.threads-bg {
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  top: -350px;
+  left: 0;
+  z-index: 0;
+}
+
+/* Profile section */
+.profile-section {
+  position: absolute;
+  top: 40px;
+  left: 24px;
+  z-index: 2;
+}
+
+/* Title section */
+.title-section {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-size: clamp(1.5rem, 2.9vw, 2.9rem);
+  font-weight: bold;
+  color: #e402e4; /* Violeta */
+  animation: pulse 2s infinite;
+}
+
+/* Bento section */
+.bento-section {
+  position: absolute;
+  top: 80%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Logo loop */
+.logo-loop {
+  width: 100vw;
+  position: absolute;
+  top: 93vh;
+  left: 0;
+  z-index: 1;
+  background: transparent;
+  padding-bottom: 32px;
+}
+
+/* Rotating text container */
+.rotating-text-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  animation: pulse 2s infinite;
+}
+
+/* Media queries para móviles */
+@media (max-width: 768px) {
+  .threads-bg {
+    top: -200px; /* Menos arriba en móvil para no cortar tanto */
+  }
+
+  .profile-section {
+    top: 20px;
+    left: 10px;
+  }
+
+  .title-section {
+    top: 8%; /* Un poco más arriba en móvil */
+    font-size: clamp(1.2rem, 3vw, 2.5rem); /* Ajuste de fuente */
+  }
+
+  .bento-section {
+    top: 85%; /* Más abajo en tablet/móvil */
+  }
+
+  .logo-loop {
+    top: 95vh; /* Ajuste para móviles */
+  }
+
+  .rotating-text-container {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-section {
+    top: 10px;
+    left: 5px;
+  }
+
+  .title-section {
+    top: 6%;
+    font-size: clamp(1rem, 4vw, 2rem);
+  }
+
+  .bento-section {
+    top: 90%;
+  }
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Glow effect */
+.glow-effect {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.8), 0 0 40px rgba(255, 255, 255, 0.6);
+}
